@@ -1,0 +1,11 @@
+{
+  "name": "nodejs-dev-3rd-edition",
+  "version": "1.0.0",
+  "description": "Workspace for following along with The Complete Node.js Developer Course",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
